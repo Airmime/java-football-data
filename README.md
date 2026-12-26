@@ -1,3 +1,5 @@
+> **DEPRECATED:** This repository is no longer maintained and has been archived.
+
 # java-football-data
 
 > ⚽️ Java library for football-data.org's API.
